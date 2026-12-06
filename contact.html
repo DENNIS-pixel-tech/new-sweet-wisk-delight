@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - SWEET WHISK DELIGHT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="contact-page">
+
+<nav>
+  <h1 class="logo">Sweet Whisk Delight</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="cakes.html">Cakes</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><button class="bag-button" type="button" aria-label="Open shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="bag-count">0</span></button></li>
+  </ul>
+</nav>
+
+<main class="contact-layout">
+  <section class="contact-copy">
+    <span class="home-eyebrow">Let’s talk cake</span>
+    <h1>Tell us what you’re <em>celebrating.</em></h1>
+    <p>Share your ideas, date and cake preferences. We will help turn them into something sweet.</p>
+    <div class="contact-details">
+      <a href="https://wa.me/254759924567" target="_blank"><i class="fab fa-whatsapp"></i><span><small>Call or WhatsApp</small>+254 759 924 567</span></a>
+      <a href="mailto:elses8826@gmail.com"><i class="fa-solid fa-envelope"></i><span><small>Email us</small>elses8826@gmail.com</span></a>
+      <div><i class="fa-solid fa-location-dot"></i><span><small>Find us</small>Limuru, Kamirithu</span></div>
+    </div>
+  </section>
+
+  <form class="contact-form" id="whatsappForm">
+    <h2>Send an enquiry</h2>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+    <label for="message">Your Message or Cake Order</label>
+    <textarea id="message" name="message" rows="5" placeholder="Type your message here... e.g., 'I'd like to order the Pink Flower Cake for Saturday...'" required></textarea>
+
+    <button type="submit">Send Message via WhatsApp</button>
+  </form>
+
+  <script>
+  document.getElementById("whatsappForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const phoneNumber = "254759924567";
+      const name = document.getElementById("name").value;
+      const userPhone = document.getElementById("phone").value;
+      const message = document.getElementById("message").value;
+
+      const whatsappMessage = 
+  `Hello Sweet Whisk Delight!%0A%0A👤 Name: ${name}%0A📞 Contact: ${userPhone}%0A💬 Message:%0A${message}`;
+
+      const whatsappURL = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
+      window.open(whatsappURL, "_blank");
+  });
+  </script>
+</main>
+ <footer>
+    <p>&copy; 2026 Sweet Whisk Delight — Baked with Love in Kamirithu 🍰</p>
+    
+    <div class="social-media">
+        <a href="https://wa.me/254759924567" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.instagram.com/munyakadennis90/?hl=en" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://web.facebook.com/dennis.munyaka.2025/" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@dennis_m_m2.0" target="_blank" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+</footer>
+<aside class="cart-drawer" aria-hidden="true">
+    <div class="cart-backdrop"></div>
+    <section class="cart-panel" aria-label="Shopping bag"><header><h2>Your bag</h2><button class="cart-close" type="button" aria-label="Close bag"><i class="fa-solid fa-xmark"></i></button></header><div class="cart-items"></div><footer class="cart-footer"><div><span>Subtotal</span><strong class="cart-total">KSh 0</strong></div><button class="checkout-button" type="button">Checkout on WhatsApp</button></footer></section>
+</aside>
+<script src="ecommerce.js"></script>
+
+</body>
+</html>

@@ -1,2 +1,2 @@
-# new-sweet-wisk-delight
-updated old repository pages
+# sweet-whisk-delight-website
+Website for Sweet Whisk Delight Home Bakery.

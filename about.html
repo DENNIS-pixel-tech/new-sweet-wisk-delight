@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Sweet Whisk Delight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="about-page">
+
+    <nav>
+        <h1 class="logo">Sweet Whisk Delight</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="cakes.html">Cakes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button class="bag-button" type="button" aria-label="Open shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="bag-count">0</span></button></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="about-hero">
+            <div class="about-hero-copy">
+                <span class="about-eyebrow">Our story</span>
+                <h2>Baked with love,<br><em>made for moments.</em></h2>
+                <p>Sweet Whisk Delight is a home-based bakery in Kamirithu creating thoughtful cakes for birthdays, anniversaries and everyday celebrations.</p>
+                <a class="about-cta" href="cakes.html">Explore our cakes <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="about-hero-image">
+                <img src="images/hero-cake.jpg" alt="A freshly decorated birthday cake">
+                <div class="about-image-note">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Baked fresh<br>with care</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-story">
+            <div class="about-story-heading">
+                <span class="about-eyebrow">Why Sweet Whisk</span>
+                <h2>Every celebration deserves something beautiful.</h2>
+            </div>
+            <div class="about-story-copy">
+                <p>We believe the best cakes combine great flavour, beautiful detail and a personal touch. Each order is baked with quality ingredients and designed to feel as special as the occasion itself.</p>
+                <p>Whether you have a clear vision or need a little inspiration, we will help bring your celebration to life.</p>
+            </div>
+        </section>
+
+        <section class="about-values" aria-label="Our promises">
+            <article>
+                <span class="value-number">01</span>
+                <i class="fa-solid fa-cookie-bite"></i>
+                <h3>Freshly baked</h3>
+                <p>Made to order with carefully selected ingredients.</p>
+            </article>
+            <article>
+                <span class="value-number">02</span>
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>Thoughtfully styled</h3>
+                <p>Elegant designs tailored to your celebration.</p>
+            </article>
+            <article>
+                <span class="value-number">03</span>
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <h3>Made with care</h3>
+                <p>Warm, personal service from start to finish.</p>
+            </article>
+        </section>
+    </main>
+
+   <footer>
+    <p>&copy; 2026 Sweet Whisk Delight — Baked with Love in Kamirithu 🍰</p>
+    
+    <div class="social-media">
+        <a href="https://wa.me/254759924567" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.instagram.com/munyakadennis90/?hl=en" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://web.facebook.com/dennis.munyaka.2025/" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@dennis_m_m2.0" target="_blank" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+</footer>
+<aside class="cart-drawer" aria-hidden="true">
+    <div class="cart-backdrop"></div>
+    <section class="cart-panel" aria-label="Shopping bag"><header><h2>Your bag</h2><button class="cart-close" type="button" aria-label="Close bag"><i class="fa-solid fa-xmark"></i></button></header><div class="cart-items"></div><footer class="cart-footer"><div><span>Subtotal</span><strong class="cart-total">KSh 0</strong></div><button class="checkout-button" type="button">Checkout on WhatsApp</button></footer></section>
+</aside>
+<script src="ecommerce.js"></script>
+</body>
+</html>

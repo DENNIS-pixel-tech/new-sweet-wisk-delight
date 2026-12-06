@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cakes - Sweet Whisk Delight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cakes-page">
+    <nav>
+        <h1 class="logo">Sweet Whisk Delight</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cakes.html" class="active">Cakes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button class="bag-button" type="button" aria-label="Open shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="bag-count">0</span></button></li>
+        </ul>
+    </nav>
+
+    <main>
+    <header class="cakes-header">
+        <span class="home-eyebrow">The cake collection</span>
+        <h1>Find the perfect<br><em>centrepiece.</em></h1>
+        <p>Freshly baked, beautifully finished and made for celebrations of every kind.</p>
+        <p class="catalog-disclaimer">Some new photos are inspiration examples from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a> and <a href="https://www.pexels.com" target="_blank" rel="noopener noreferrer">Pexels</a>. Confirm the design, size and final price with us when ordering.</p>
+    </header>
+
+    <section class="cakes-section catalog-section">
+        <div class="shop-toolbar">
+            <label for="cakeSearch"><i class="fa-solid fa-magnifying-glass"></i><input id="cakeSearch" type="search" placeholder="Search cakes"></label>
+            <span class="shop-result-count">12 cakes</span>
+        </div>
+
+        <div class="cake-gallery">
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/hero-cake.jpg" alt="Birthday Sprinkles Cake"><a class="download-cake" href="images/hero-cake.jpg" download aria-label="Download Birthday Sprinkles Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3> 1KG Birthday Sprinkles Cake</h3>
+                <p>The perfect centerpiece for any birthday! White frosting with pink trim and colorful sprinkles.</p>
+                <span class="price">KSh 1,800</span>
+                <button type="button" class="order-btn add-to-bag" data-name="1KG Birthday Sprinkles Cake" data-price="1800" data-image="images/hero-cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/cake-choco-stars.jpg" alt="Chocolate Stars Cake"><a class="download-cake" href="images/cake-choco-stars.jpg" download aria-label="Download Chocolate Stars Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3> 1KG Stars Cake</h3>
+                <p>A simple and elegant design with delicate chocolate stars on white frosting.</p>
+                <span class="price">KSh 2,000</span>
+                <button type="button" class="order-btn add-to-bag" data-name="1KG Stars Cake" data-price="2000" data-image="images/cake-choco-stars.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/cake-blue-swirl.jpg" alt="Blue Swirl Cake"><a class="download-cake" href="images/cake-blue-swirl.jpg" download aria-label="Download Blue Swirl Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3> 1KG Swirl Celebration Cake</h3>
+                <p>A classic vanilla cake with beautiful blue piping and cherry details.</p>
+                <span class="price">KSh 1,800</span>
+                <button type="button" class="order-btn add-to-bag" data-name="1KG Swirl Celebration Cake" data-price="1800" data-image="images/cake-blue-swirl.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/cake-chocolate-ganache.jpg" alt="Chocolate Ganache Cake"><a class="download-cake" href="images/cake-chocolate-ganache.jpg" download aria-label="Download Chocolate Ganache Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>1KG Chocolate Ganache Cake</h3>
+                <p>Deep, dark, and decadent. A true chocolate lover's dream with a smooth ganache finish.</p>
+                <span class="price">KSh 2,200</span>
+                <button type="button" class="order-btn add-to-bag" data-name="1KG Chocolate Ganache Cake" data-price="2200" data-image="images/cake-chocolate-ganache.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/cake-pink-flower.jpg" alt="Pink Flower Cake"><a class="download-cake" href="images/cake-pink-flower.jpg" download aria-label="Download Pink Flower Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Elegant 1KG Pink Flower Cake</h3>
+                <p>A beautiful cake with a smooth pink finish and delicate flower details.</p>
+                <span class="price">KSh 2,000</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Elegant 1KG Pink Flower Cake" data-price="2000" data-image="images/cake-pink-flower.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/Row 5KG Cake.jpg" alt="Row 5KG Cake"><a class="download-cake" href="images/Row 5KG Cake.jpg" download aria-label="Download 5KG Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Elegant Row 5KG Cake</h3>
+                <p>A beautiful cake with a smooth row finish and delicate row details.</p>
+                <span class="price">KSh 7,500</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Elegant Row 5KG Cake" data-price="7500" data-image="images/Row 5KG Cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/pink-layer-cake.jpg" alt="Pink and lavender floral celebration cake"><a class="download-cake" href="images/pink-layer-cake.jpg" download aria-label="Download Pink Floral Celebration Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Pink Floral Celebration Cake</h3>
+                <p>A pastel celebration cake with delicate piped buttercream flowers.</p>
+                <span class="price">KSh 2,300</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Pink Floral Celebration Cake" data-price="2300" data-image="images/pink-layer-cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/vanilla-birthday-cake.jpg" alt="Almond-covered celebration cake with fruit and cream"><a class="download-cake" href="images/vanilla-birthday-cake.jpg" download aria-label="Download Almond Fruit Celebration Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Almond Fruit Celebration Cake</h3>
+                <p>A light cream-finished cake topped with fruit and chocolate details.</p>
+                <span class="price">KSh 2,700</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Almond Fruit Celebration Cake" data-price="2700" data-image="images/vanilla-birthday-cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/chocolate-layer-cake.jpg" alt="Chocolate layer cake with ganache drip"><a class="download-cake" href="images/chocolate-layer-cake.jpg" download aria-label="Download Chocolate Ganache Drip Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Chocolate Ganache Drip Cake</h3>
+                <p>Deep chocolate sponge with silky frosting and a glossy ganache finish.</p>
+                <span class="price">KSh 2,800</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Chocolate Ganache Drip Cake" data-price="2800" data-image="images/chocolate-layer-cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/strawberry-cream-cake.jpg" alt="Chocolate layer cake topped with red berry glaze"><a class="download-cake" href="images/strawberry-cream-cake.jpg" download aria-label="Download Berry Chocolate Layer Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Berry Chocolate Layer Cake</h3>
+                <p>Chocolate layers with a smooth cream filling and a bright berry topping.</p>
+                <span class="price">KSh 2,900</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Berry Chocolate Layer Cake" data-price="2900" data-image="images/strawberry-cream-cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/celebration-cream-cake.jpg" alt="Slice of layered cream cake topped with strawberry"><a class="download-cake" href="images/celebration-cream-cake.jpg" download aria-label="Download Strawberry Cream Cake Slice photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Strawberry Cream Cake Slice</h3>
+                <p>A generous slice of soft layered sponge, fresh cream and strawberry.</p>
+                <span class="price">KSh 500</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Strawberry Cream Cake Slice" data-price="500" data-image="images/celebration-cream-cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            <div class="cake-item">
+                <div class="cake-image-wrap"><img src="images/chocolate-fudge-cake.jpg" alt="Stack of rich chocolate fudge cake squares"><a class="download-cake" href="images/chocolate-fudge-cake.jpg" download aria-label="Download Chocolate Fudge Cake photo"><i class="fa-solid fa-download"></i></a></div>
+                <h3>Chocolate Fudge Cake Squares</h3>
+                <p>Rich, soft chocolate cake squares finished with a generous fudge topping.</p>
+                <span class="price">KSh 600</span>
+                <button type="button" class="order-btn add-to-bag" data-name="Chocolate Fudge Cake Squares" data-price="600" data-image="images/chocolate-fudge-cake.jpg"><i class="fa-solid fa-bag-shopping"></i> Add to bag</button>
+            </div>
+
+            </div>
+    </section>
+    </main>
+   <footer>
+    <p>&copy; 2026 Sweet Whisk Delight — Baked with Love in Kamirithu 🍰</p>
+    
+    <div class="social-media">
+        <a href="https://wa.me/254759924567" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.instagram.com/munyakadennis90/?hl=en" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://web.facebook.com/dennis.munyaka.2025/" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@dennis_m_m2.0" target="_blank" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+</footer>
+<aside class="cart-drawer" aria-hidden="true">
+    <div class="cart-backdrop"></div>
+    <section class="cart-panel" aria-label="Shopping bag">
+        <header><h2>Your bag</h2><button class="cart-close" type="button" aria-label="Close bag"><i class="fa-solid fa-xmark"></i></button></header>
+        <div class="cart-items"></div>
+        <footer class="cart-footer"><div><span>Subtotal</span><strong class="cart-total">KSh 0</strong></div><button class="checkout-button" type="button">Checkout on WhatsApp</button></footer>
+    </section>
+</aside>
+<script src="ecommerce.js"></script>
+</body>
+</html>
